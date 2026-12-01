@@ -8,3 +8,6 @@ Simple software for internal use in tlp. art project, for creating animatics fro
 
 ## Limitations
 - Currently only translated in Russian
+
+## Screenshots
+<img width="1920" height="1032" alt="tlp. animatic demo" src="https://github.com/user-attachments/assets/75753837-3891-459b-91f3-bf926ce483a3" />
